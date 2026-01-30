@@ -1,0 +1,69 @@
+Binding Latency and Regime Structure in the P300 Event-Related Potential
+
+Overview
+
+This repository contains analysis code and pipelines for studying temporal binding dynamics in the P300 event-related potential (ERP).
+The central empirical question addressed here is:
+How does the timing of neural binding relate to the moment when cognitive content becomes phenomenally available, and how does this relationship change under different task and physiological regimes?
+Using EEG data from standard oddball and Flanker-style paradigms, we examine how binding latency, task load, and fatigue interact to produce distinct temporal regimes in P300 generation.
+
+
+Core Empirical Findings (High-Level)
+
+
+Across subjects and conditions, we observe:
+A stable P300 peak latency (≈350–400 ms) across regimes
+Systematic shifts in the timing of pre-P300 neural binding events
+Two reproducible temporal regimes:
+Early-binding regime: binding precedes P300
+Late-binding regime: binding follows P300
+Regime transitions correlated with load, fatigue, and trial context
+These results suggest that P300 latency reflects a global availability window, while underlying binding dynamics adapt flexibly to maintain this window under varying constraints.
+
+Conceptual Framing
+
+The analyses are organized around three operational constructs:
+Binding latency
+A data-driven estimate of when distributed neural activity stabilizes into a task-relevant configuration.
+Load / Slack proxies
+Quantities reflecting task demand, physiological state, or resource availability.
+Regimes
+Distinct temporal relationships between binding and availability, identified empirically rather than assumed a priori.
+No claims are made here about the ontological nature of binding; the focus is on measurable timing relationships.
+
+Data Sources
+
+EEG datasets sourced from OpenNeuro
+Paradigms include:
+Oddball tasks
+Flanker tasks
+Raw data are not redistributed here; links and dataset identifiers are provided.
+Users are responsible for complying with the original dataset licenses.
+
+Reproducibility
+
+All analyses are scripted and parameterized. Random seeds set where applicable. Figures and summary statistics are generated programmatically
+
+Pipelines are designed to run end-to-end
+
+Intended Use
+
+This repository supports:
+Replication of reported analyses
+Extension to additional EEG datasets. Comparative work on ERP timing and cognitive regimes. 
+It is not intended as a clinical diagnostic or intervention tool.
+
+Citation
+
+If you use this code or reproduce figures, please cite:
+Author(s). Binding latency and regime structure in the P300 event-related potential. GitHub repository.
+(Manuscript citation to be added upon publication.)
+
+Status
+
+Active development.
+Code may be refined for clarity and performance.
+
+Contact
+
+For questions or issues, please open a GitHub issue.
